@@ -32,6 +32,7 @@ layout: default
   </div>
 </section>
 {% include portfolio_grid.html %}
+{% include extensions_grid.html %}
 <section class="success" id="contact">
   <div class="container"><div class="row"><div class="col-lg-10 col-lg-offset-1 text-center contact-copy">
     {% capture contact %}{% include_relative content/contact.md %}{% endcapture %}
@@ -45,4 +46,5 @@ layout: default
 {% capture matcher %}{% include_relative content/project-measurement-matcher.md %}{% endcapture %}
 {% capture automation %}{% include_relative content/project-weekly-report-automation.md %}{% endcapture %}
 {% capture habitbandz %}{% include_relative content/project-habit-bandz.md %}{% endcapture %}
-{% include modals.html research=research matcher=matcher automation=automation habitbandz=habitbandz %}
+{% capture hover %}{% include_relative content/project-hover-preview.md %}{% endcapture %}
+{% include modals.html research=research matcher=matcher automation=automation habitbandz=habitbandz hover=hover %}

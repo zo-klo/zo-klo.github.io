@@ -16,6 +16,7 @@ Open a file, click the pencil icon, edit, and choose **Commit changes**. Changes
 | Theses and PDF/repository links | [content/Theses.md](content/Theses.md) |
 | NLP analysis project | [content/project-sentiment-analysis.md](content/project-sentiment-analysis.md) |
 | Measurement Matcher project | [content/project-measurement-matcher.md](content/project-measurement-matcher.md) |
+| Hover Preview extension | [content/project-hover-preview.md](content/project-hover-preview.md) |
 | Weekly survey reporting automation | [content/project-weekly-report-automation.md](content/project-weekly-report-automation.md) |
 | Habit Bandz UX research case study | [content/project-habit-bandz.md](content/project-habit-bandz.md) |
 | Contact text and links | [content/contact.md](content/contact.md) |
